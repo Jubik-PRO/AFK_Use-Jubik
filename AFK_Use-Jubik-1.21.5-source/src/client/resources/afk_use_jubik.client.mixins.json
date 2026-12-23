@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.jubik.afkuse.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientInputAccessor",
+    "KeyboardInputMixin",
+    "EntityRenderDispatcherMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
