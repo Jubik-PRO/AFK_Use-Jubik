@@ -4,6 +4,17 @@
 
 ---
 
+<p align="center">
+  <a href="https://discord.gg/SXKZ8HA3QT">
+    <img src="https://cdn.modrinth.com/data/cached_images/6937eed921270d8fc8d9109a0f102f81af454ad4.jpeg" alt="Jubik SERVER" width="48">
+  </a>
+  <a href="https://youtube.com/@Jubik_PRO">
+    <img src="https://cdn.modrinth.com/data/cached_images/ac227e2a1eb2ff0b798c68baec688db26b594be4_0.webp" alt="Jubik YT" width="48">
+  </a>
+</p>
+
+---
+
 ### ✨ Features
 
 * **Automated Activity:** Simulates basic movement patterns including walking, turning, and jumping.
